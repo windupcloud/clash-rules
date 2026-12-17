@@ -1,4 +1,4 @@
-# Japanese ACG, illustration, doujin and creator support platforms.
+# ACG, illustration, doujin, manga and creator support platforms.
 # Source: user-reviewed domain list (2026-12-14).
 # Shared CDN parent domains must not be routed wholesale.
 payload:
@@ -49,3 +49,18 @@ payload:
   - DOMAIN-SUFFIX,nicoseiga.jp
   - DOMAIN-SUFFIX,nimg.jp
   - DOMAIN-SUFFIX,simg.jp
+  # PicACG (哔咔漫画)
+  - DOMAIN-SUFFIX,manhuapica.com
+  - DOMAIN-SUFFIX,manhuabika.com
+  - DOMAIN-SUFFIX,picacomic.com
+  - DOMAIN-SUFFIX,picacomic.xyz
+  - DOMAIN-SUFFIX,picacgp.com
+  - DOMAIN-SUFFIX,picacgy.com
+  - DOMAIN-SUFFIX,picacn.xyz
+  - DOMAIN-SUFFIX,picacg2022.com
+  - DOMAIN-SUFFIX,picawang.com
+  - DOMAIN-SUFFIX,bikaa.xyz
+  - DOMAIN-SUFFIX,bikac.xyz
+  - DOMAIN-SUFFIX,bikaios.xyz
+  - DOMAIN-SUFFIX,wikawika.xyz
+  - DOMAIN-SUFFIX,diwodiwo.xyz

@@ -3,7 +3,6 @@ payload:
   - DOMAIN-SUFFIX,yarnpkg.com
   - DOMAIN-SUFFIX,maying.co
   - DOMAIN-SUFFIX,npmjs.org
-  - DOMAIN-SUFFIX,npmjs.org
   - DOMAIN-SUFFIX,registry.npmjs.org
   - DOMAIN-SUFFIX,proxy.golang.org
   # > Apple Push Notification Service
@@ -776,8 +775,20 @@ payload:
   - DOMAIN-SUFFIX,discord.media
   - DOMAIN-SUFFIX,discordapp.com
   - DOMAIN-SUFFIX,discordapp.net
-  - DOMAIN-SUFFIX,sourceforge.net
   - DOMAIN-KEYWORD,duolingo
   - DOMAIN-SUFFIX,ereader.wsj.net
   - DOMAIN-SUFFIX,fimport.nyao.xyz
   - DOMAIN-SUFFIX,hostloc.com
+  # 91porn
+  - DOMAIN-SUFFIX,91porn.com
+  - DOMAIN-SUFFIX,91porny.com
+  - DOMAIN-SUFFIX,91porn.best
+  - DOMAIN-SUFFIX,91pornplus.com
+  - DOMAIN-SUFFIX,91pornvideo.com
+  - DOMAIN-SUFFIX,91pornforum.com
+  - DOMAIN-SUFFIX,91p49.com
+  - DOMAIN-SUFFIX,91p07.com
+  - DOMAIN-SUFFIX,91vps.club
+  - DOMAIN-SUFFIX,killcovid2021.com
+  - DOMAIN-SUFFIX,porn91.org
+  - DOMAIN-KEYWORD,91porn

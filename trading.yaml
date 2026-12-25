@@ -71,3 +71,7 @@ payload:
   - DOMAIN-SUFFIX,bitfinex.com
   - DOMAIN-SUFFIX,bitstamp.net
   - DOMAIN-SUFFIX,gemini.com
+  # Prediction markets & analytics
+  - DOMAIN-SUFFIX,openmarket.xyz
+  - DOMAIN-SUFFIX,kiyotaka.ai
+  - DOMAIN-SUFFIX,polymarket.com
